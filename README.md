@@ -2,7 +2,7 @@
 
 
 
-Student: syeda sabahat fatimah naqvi  
+Student: Syeda Sabahat Fatimah Naqvi  
 
 Roll No: 260201098  
 
